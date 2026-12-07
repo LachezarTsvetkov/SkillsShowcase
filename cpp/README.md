@@ -32,3 +32,16 @@
 
 ## Projects
 - [🚢] `BoardGame_Logic`: Simple logic for a card game (cards, monster and spell cards, deck)
+
+## Building
+
+1. Run `Generateprojects.bat` (premake, Visual Studio 2026).
+2. Open `build/SkillsShowcase.slnx`. Everything generated lives in `build/`, which is not committed.
+3. Build and run the tests through Test Explorer.
+
+## Adding an exercise
+
+1. Create `<Topic>/<Subtopic>/NN-<ExerciseName>/` with a `src/` and a `tests/` folder (both need at least one file).
+2. Re-run `Generateprojects.bat`.
+
+Every folder containing both `src/` and `tests/` automatically becomes its own test project, so an unfinished exercise never breaks the build of the others.
